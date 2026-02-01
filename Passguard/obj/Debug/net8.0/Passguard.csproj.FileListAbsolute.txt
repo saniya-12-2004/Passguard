@@ -1,0 +1,15 @@
+C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.exe
+C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.deps.json
+C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.runtimeconfig.json
+C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.dll
+C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.pdb
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.AssemblyInfo.cs
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.sourcelink.json
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.dll
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\refint\Passguard.dll
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.pdb
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\Passguard.genruntimeconfig.cache
+C:\Users\DELL\source\repos\Passguard\Passguard\obj\Debug\net8.0\ref\Passguard.dll

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Passguard</id>
+    <version>1.0.0</version>
+    <authors>Passguard</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="c208d910fb47789357b2f9c140a0679343168716" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.runtimeconfig.json" target="lib\net8.0\Passguard.runtimeconfig.json" />
+    <file src="C:\Users\DELL\source\repos\Passguard\Passguard\bin\Debug\net8.0\Passguard.dll" target="lib\net8.0\Passguard.dll" />
+  </files>
+</package>
